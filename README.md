@@ -1,6 +1,6 @@
 # PRAXO-CORE for C
 
-PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. C11 implementation of the PRAXO-CORE Core contract with source version `0.12.0`. The normative contract is [`spec/`](https://github.com/axisvela/praxo-core/blob/main/spec/README.md); Go remains the reference implementation.
+PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. C11 implementation of the PRAXO-CORE Core contract with source version `0.16.0`. The normative contract is [`spec/`](https://github.com/axisvela/praxo-core/blob/main/spec/README.md); Go remains the reference implementation.
 
 ## At a glance
 
