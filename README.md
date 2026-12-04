@@ -63,6 +63,7 @@ Runnable examples live under [`language/c/examples`](language/c/examples).
 | [event-sink](language/c/examples/event-sink) | This example uses the C Core sink composition to fan out lifecycle and tool events and filter the tool-only stream. |
 | [hitl](language/c/examples/hitl) | This example demonstrates a write tool that requires human approval: |
 | [identity-policy](language/c/examples/identity-policy) | This example binds a trusted principal to a C Core policy callback and rejects missing, inactive, role-mismatched, and tenant-mismatched actions. |
+| [kelivela](language/c/examples/kelivela) | The C Core exposes `px_kelivela_config`, `px_kelivela_open`, `px_kelivela_read`, `px_kelivela_write`, `px_kelivela_list`, `px_kelivela_delete`, `px_kelivela_execute`, `px_kelivela_tools`, and `px_kelivela_close` in `language/c/src/kelivela.h`. |
 | [live-model](language/c/examples/live-model) | This example connects the C Core to an OpenAI-compatible endpoint through the existing `px_openai_generate` adapter and registers one low-risk `get_time(zone)` tool. The model may only call `get_time`; every other tool call is denied by policy. |
 | [mcp](language/c/examples/mcp) | This example uses a caller-owned in-process transport with the C MCP client. It covers initialize, `tools/list`, and `tools/call` without a server process. |
 | [provider-fallback](language/c/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary error when both fail. |
