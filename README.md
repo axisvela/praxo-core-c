@@ -48,7 +48,7 @@ See the [full C README](language/c/README.md) for complete installation, build, 
 | Gemini model | native (transport seam) | `PxGemini`; caller supplies HTTP transport; `px_gemini_generate_stream` reassembles Gemini SSE |
 | MCP client | native (transport seam) | `PxMcpClient`; caller supplies `PxMcpTransport` |
 | Harmovela sink | native (transport seam) | `praxo_harmovela`; caller supplies HTTP transport |
-| OpenTelemetry sink | native (transport seam) | `PxOtelSink`; caller supplies `PxOtelTransport` |
+| OpenTelemetry sink | native (transport seam) | `PxOtelSink` and `PxOtelMetrics`; caller supplies `PxOtelTransport` |
 | Subagent delegation | native (synchronous seam) | `px_subagent_run`; no asynchronous manager |
 | Retriever | native | `PxDocument`, `PxRetriever`, `px_retrieve` |
 
