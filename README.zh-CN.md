@@ -11,10 +11,10 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo-core-c` |
 | 注册表 | [xmake](https://packages.xmake.io/packages/praxo-core) |
 | 安装 | `xrepo install praxo-core` |
-| 当前源码版本 | `0.29.1` |
+| 当前源码版本 | `0.30.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published on xmake 0.16.0; source tag c/v0.29.1; xmake 0.29.1 PR #11589 open; vcpkg and Conan submissions open |
-| 规范源码标签 | [`c/v0.29.1`](https://github.com/axisvela/praxo-core/tree/c/v0.29.1) |
+| 发布状态 | published on xmake 0.16.0; source tag c/v0.30.0; xmake 0.29.1 PR #11589 open; vcpkg and Conan submissions open |
+| 规范源码标签 | [`c/v0.30.0`](https://github.com/axisvela/praxo-core/tree/c/v0.30.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/c/) / [English](https://axisvela.github.io/praxo-core/languages/c/) |
