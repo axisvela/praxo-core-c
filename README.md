@@ -1,6 +1,6 @@
 # PRAXO-CORE for C
 
-PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. C11 implementation of the PRAXO-CORE Core contract (`SPEC_VERSION` `0.4.0`) with source version `0.30.0`. The normative contract is [`spec/`](https://github.com/axisvela/praxo-core/blob/main/spec/README.md); Go remains the reference implementation.
+PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. C11 implementation of the PRAXO-CORE Core contract (`SPEC_VERSION` `0.5.0`) with source version `0.30.0`. The normative contract is [`spec/`](https://github.com/axisvela/praxo-core/blob/main/spec/README.md); Go remains the reference implementation.
 
 ## At a glance
 
@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core-c` |
 | Registry | [xmake](https://packages.xmake.io/packages/praxo-core) |
 | Install | `xrepo install praxo-core` |
-| Current version | `0.30.1` |
+| Current version | `0.31.0` |
 | Registry publication | published |
-| Publication status | published on xmake 0.16.0; source tag c/v0.30.1; xmake 0.29.1 PR #11589 open; vcpkg and Conan submissions open |
-| Canonical source tag | [`c/v0.30.1`](https://github.com/axisvela/praxo-core/tree/c/v0.30.1) |
+| Publication status | published on xmake 0.16.0; source tag c/v0.31.0; xmake 0.29.1 PR #11589 open; vcpkg and Conan submissions open |
+| Canonical source tag | `c/v0.31.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/c/ |
 | License | MIT |
 
