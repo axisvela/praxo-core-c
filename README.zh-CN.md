@@ -40,7 +40,7 @@ xrepo install praxo-core
 | MCP client | native (transport seam) | `PxMcpClient`; caller supplies `PxMcpTransport` |
 | Harmovela sink | native (transport seam) | `praxo_harmovela`; caller supplies HTTP transport |
 | OpenTelemetry sink | native (transport seam) | `PxOtelSink` and `PxOtelMetrics`; caller supplies `PxOtelTransport` |
-| Subagent delegation | native (synchronous seam) | `px_subagent_run`; no asynchronous manager |
+| Subagent delegation | native (governed) | `praxo_delegation04.h` (`px_deleg04_manager_create`/`launch`/`cancel`/`wait`) |
 | Retriever | native | `PxDocument`, `PxRetriever`, `px_retrieve` |
 
 ## 示例与教程
